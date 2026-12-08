@@ -1,0 +1,19 @@
+{
+  "id": "INVEST01",
+  "title": "Investment Portfolio Planner",
+  "subject": "Financial Literacy",
+  "level": 1,
+  "ilm": "INVEST01",
+  "version": "1.0.5",
+  "runtime": "1.0.2",
+  "maxPoints": 1000,
+  "lo": [
+    "FINLIT.INVESTMENT.OPTIONS",
+    "FINLIT.INVESTOR.NEEDS",
+    "FINLIT.RISK.ALLOCATION",
+    "FINLIT.PORTFOLIO.DESIGN"
+  ],
+  "build": "2026-12-07",
+  "sourceFramework": "L1LC01_WeatherStation_v1.0.0",
+  "packageFiles": "Ulipsu HTML project framework retained; learning content adapted for investment portfolio planning."
+}

@@ -1,0 +1,31 @@
+INVESTMENT PORTFOLIO PLANNER — NARRATION SCRIPT
+Version 1.0.4
+
+PAGE 1 — PROJECT INTRODUCTION
+Hello, young strategists!
+Your mission is to create an investment plan that perfectly matches a real-life investor's needs.
+You will analyse someone’s income, goals, and risk level and use that to build a portfolio of different investment options.
+Let’s get into it!
+
+Suggested audio filename: page-01-introduction.mp3
+
+PAGE 2 — UNDERSTAND THE INVESTMENT OPTIONS
+Understand the investment options.
+In this table, think about how each option can support a different goal.
+
+Suggested audio filename: page-02-investment-options.mp3
+
+PAGE 3 — SELECT AN INVESTOR
+Select one investor, read the details, and click Next.
+
+Suggested audio filename: page-03-select-investor.mp3
+
+PAGE 4 — BUILD THE PORTFOLIO
+Create an investor portfolio that suits the risk appetite and time frame of the investor.
+
+Suggested audio filename: page-04-build-portfolio.mp3
+
+NOTES
+- The text above is the narration script, not recorded audio.
+- Place the corresponding MP3 files in this folder using the suggested filenames.
+- Pages 5 and 6 do not have narration text supplied yet.
