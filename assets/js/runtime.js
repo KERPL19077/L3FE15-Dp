@@ -151,10 +151,10 @@ function reviewScene() { return { id: 'review', name: 'Review and submit', help:
   }
   el.innerHTML = CFG.reviewHtml(S, ensureData(), K); var ok = allDone();
   setFoot({ main: 'Submit', en: ok, cls: 'gold', st: ok ? '' : 'Finish every step first.', go: function () {
-    showLayer('<h2>Submit your project?</h2><p>You can’t change answers after this.</p><p class="ra"><button class="btn" data-close="1">Not yet</button><button class="btn gold" id="yes">Submit now</button></p>'); $('#yes').addEventListener('click', function () { hideLayer(); doSubmit(); });
+    downloadPDF(); doSubmit();
   } });
 } }; }
-function downloadPDF() { var b = buildPDF().blob(), name = C.id + '_' + C.short + '_Certificate.pdf'; if (window.UlipsuBridge && UlipsuBridge.downloadBlob) { UlipsuBridge.downloadBlob(b, name, 'application/pdf'); return; } try { var a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = name; document.body.appendChild(a); a.click(); a.remove(); } catch (e) {} }
+function downloadPDF() { var b = buildPDF().blob(), name = CFG.pdfName || (C.id + '_' + C.short + '_Certificate.pdf'); if (window.UlipsuBridge && UlipsuBridge.downloadBlob) { UlipsuBridge.downloadBlob(b, name, 'application/pdf'); return; } try { var a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = name; document.body.appendChild(a); a.click(); a.remove(); } catch (e) {} }
 /* ---------- bridge, boot ---------- */
 function bridgeInit() {
   if (!window.UlipsuBridge) return;
